@@ -8,10 +8,10 @@
 | 核心概念 | State,Getter,Mutation,Action,Module | state,action,reducer,store,connect |
 
 * VUEX数据流向图
-![VUEX数据流向图](https://vuex.vuejs.org/vuex.png)
+![VUEX数据流向图](vuex.png)
 * DVA数据流向图
 
-![DVA数据流向图](https://zos.alipayobjects.com/rmsportal/PPrerEAKbIoDZYr.png)
+![DVA数据流向图](dva.png)
 
 
 # 详细对比：
