@@ -22,7 +22,7 @@
 | 核心对象         | store                           | store                                               |
 | 数据存储         | store                           | store                                               |
 | 状态更新提交接口 | dispatch                        | commit                                              |
-| 状态更新提交参数 | 带type和payload的==Action==     | 带type和payload的mutation==提交对象/参数==          |
+| 状态更新提交参数 | 带type和payload的Action         | 带type和payload的mutation提交对象/参数              |
 | 状态更新计算     | reducer                         | mutation handler                                    |
 | 限制             | reducer必须是纯函数，不支持异步 | mutation handler必须是非异步方法                    |
 | 特性             | 支持中间件                      | 支持带缓存的getter，用于获取state经过某些计算后的值 |
@@ -41,7 +41,7 @@ store和state是最基本的概念，VUEX没有做出改变。其实VUEX对整�
 
 | 比较对象     | React-Redux                                        | VUEX                                                                                      |
 | ------------ | -------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| 状态注入组件 | Provider/>组件结合connect方法                      | C1ue.use(Vuex)将Vuex应用为全局的plugin，再将store对象传入根VUE实例                        |
+| 状态注入组件 | <Provider/>组件结合connect方法                     | Vue.use(Vuex)将Vuex应用为全局的plugin，再将store对象传入根VUE实例                         |
 | 容器组件     | 通过connect关联了state的组件，并被传入dispatch接口 | 没有这个概念                                                                              |
 | 展示组件     | 不与state或dispatch直接产生关系                    | 在组件中可以获取this.$store.state.*，也进行this.$store.commit()等等                       |
 | 特性         | connect支持mapStatesToProps方法，用于自定义映射    | VUEX提供mapState，mapGetter，mapMutation等方法，用于生成store内部属性对组件内部属性的映射 |
