@@ -1,7 +1,7 @@
 # [单页（组件）内 状态更新](R.302.单页state)
 # 共享状态
 > 状态机
-![单向数据流](flow.png)
+![单向数据流](images/flow.png)
 
 * [flux](R.303.flux)
 * [redux](R.304.redux)
