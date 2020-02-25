@@ -4,3 +4,4 @@
 
 # 备忘录
 [国内镜像](mirror设置)
+[babel使用](babel)
