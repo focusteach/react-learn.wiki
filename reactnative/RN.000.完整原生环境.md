@@ -1,6 +1,6 @@
 **React Native Cli**
 
-# andoird
+# android
 ## windows
 ### 安装依赖软件
 choco install -y nodejs.install python2 jdk8
@@ -43,4 +43,13 @@ https://developer.android.google.cn/studio/
   ANDROID_HOME=c:\Users\YOUR_USERNAME\AppData\Local\Android\Sdk
   PATH=PATH;c:\Users\YOUR_USERNAME\AppData\Local\Android\Sdk\platform-tools
 
+```
+
+
+# ios
+## 安装node, watch, yarn, xcode
+```
+brew install node
+brew install watchman
+npm install -g yarn
 ```
