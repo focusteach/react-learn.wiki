@@ -14,49 +14,6 @@
 - [文本输入](https://reactnative.cn/docs/textinput/)
 - [按钮](https://reactnative.cn/docs/button/)
 
-## Webview
-
-官方[webview](https://reactnative.cn/docs/webview/)已废弃，推荐使用[社区版](https://github.com/react-native-community/react-native-webview/blob/master/docs/Getting-Started.md)
-
-- 安装
-
-  ```
-  yarn add react-native-webview
-  ```
-
-> ios
-
-```
-cd ios
-pod install
-```
-
-> 安卓 android/gradle.properties
-
-```
-android.useAndroidX=true
-android.enableJetifier=true
-```
-
-- 使用
-
-  ```
-  import {WebView} from 'react-native-webview';
-  ```
-
-  ```
-  <View style={{flex:1}}>
-           <WebView style={styles.webview_style}
-          source={{uri: url}}
-          startInLoadingState={true}
-          domStorageEnabled={true}
-          javaScriptEnabled={true}
-          >
-          </WebView>
-  </View>
-
-  ```
-
 # 基础
 
 ## 样式

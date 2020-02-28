@@ -1,4 +1,49 @@
-# 方式 1：RN Webview 向 H5 注入 JS
+# Webview 基础使用
+
+官方[webview](https://reactnative.cn/docs/webview/)已单独放到[社区版](https://github.com/react-native-community/react-native-webview/blob/master/docs/Getting-Started.md)管理
+
+- 安装
+
+  ```
+  yarn add react-native-webview
+  ```
+
+> ios
+
+```
+cd ios
+pod install
+```
+
+> 安卓 android/gradle.properties
+
+```
+android.useAndroidX=true
+android.enableJetifier=true
+```
+
+- 使用
+
+  ```
+  import {WebView} from 'react-native-webview';
+  ```
+
+  ```
+  <View style={{flex:1}}>
+           <WebView style={styles.webview_style}
+          source={{uri: url}}
+          startInLoadingState={true}
+          domStorageEnabled={true}
+          javaScriptEnabled={true}
+          >
+          </WebView>
+  </View>
+
+  ```
+
+# Webview 和 H5 交互的两种方式
+
+## 方式 1：RN Webview 向 H5 注入 JS
 
 此方式可作为 Webview 向 H5 端传递数据。
 RN Webview 有以下属性，可以注入一段 js，然后在相应的时间调用。
@@ -111,7 +156,7 @@ RN 端
 
 这种方式和 OC 中 WKWebView 注入 JS 的原理基本一致。
 
-# 方式 2：Webview 和 H5 相互发送监听消息
+## 方式 2：Webview 和 H5 相互发送监听消息
 
 该方式可双向发送数据信息。
 
